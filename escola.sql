@@ -1,0 +1,1 @@
+SELECT * FROM vw_alunos_menores;
